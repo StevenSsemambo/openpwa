@@ -1,0 +1,10 @@
+
+{
+  "name": "Open Shelf v6",
+  "short_name": "OpenShelf",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0f2e1c",
+  "theme_color": "#123524",
+  "icons": []
+}

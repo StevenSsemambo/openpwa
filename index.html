@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Shelf v6 - Uganda Science</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Open Shelf v6</h1>
+  <nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('subjects')">Subjects</button>
+    <button onclick="showSection('planner')">Planner</button>
+    <button onclick="showSection('groups')">Groups</button>
+    <button onclick="showSection('peers')">Peers</button>
+    <button onclick="showSection('reminders')">Reminders</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="active">
+<h2>Uganda Science Curriculum</h2>
+<p>Subjects: Mathematics, Physics, Chemistry, Biology</p>
+</section>
+
+<section id="subjects">
+<h2>Subjects</h2>
+<ul>
+<li>Mathematics</li>
+<li>Physics</li>
+<li>Chemistry</li>
+<li>Biology</li>
+</ul>
+</section>
+
+<section id="planner">
+<h2>Study Planner</h2>
+<input id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add</button>
+<ul id="taskList"></ul>
+</section>
+
+<section id="groups">
+<h2>Group Chat</h2>
+<input id="chatInput" placeholder="Message">
+<input type="file" id="fileInput">
+<button onclick="sendMessage()">Send</button>
+<div id="chatBox"></div>
+</section>
+
+<section id="peers">
+<h2>Peer Requests</h2>
+<input id="peerName" placeholder="Student name">
+<button onclick="sendPeerRequest()">Send Request</button>
+<ul id="peerRequests"></ul>
+</section>
+
+<section id="reminders">
+<h2>Set Reminder</h2>
+<input type="datetime-local" id="reminderTime">
+<button onclick="setReminder()">Set Reminder</button>
+</section>
+
+</main>
+
+<audio id="alarmSound" src="assets/alarm.mp3"></audio>
+
+<script src="js/app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+
+body { font-family: Arial; margin:0; background:#0f2e1c; color:white; }
+header { background:#123524; padding:10px; }
+nav button { margin:5px; padding:8px; background:#1e5f3c; color:white; border:none; }
+section { display:none; padding:20px; }
+section.active { display:block; }
+input, button { margin:5px; padding:8px; }
+#chatBox { margin-top:10px; background:#1b3d2b; padding:10px; height:200px; overflow:auto; }
